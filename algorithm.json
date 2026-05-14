@@ -1,0 +1,43 @@
+{
+  "slug": "protein-folding",
+  "name": "Protein Folding via Annealing (QUBO)",
+  "version": "1.0.0",
+  "author": "openqc-team",
+  "license": "Apache-2.0",
+  "description": "Solve simplified protein folding using QUBO formulation on a coarse-grained lattice model. Maps amino acid sequences to lattice positions, minimizes energy via annealing. Research-grade problem \u2014 even toy proteins (5-8 amino acids) require 50+ QUBO variables. Menten AI (D-Wave) demonstrated this approach for peptide design. Requires validated QUBO formulation for lattice protein models.",
+  "owner": "openqc",
+  "scope": "catalog",
+  "access": "open",
+  "implementation_mode": "catalog_synced",
+  "industries": [
+    "pharma"
+  ],
+  "techniques": [
+    "annealing"
+  ],
+  "difficulty": "advanced",
+  "computation_model": "annealing",
+  "algorithm_type": "annealing",
+  "qubit_count": 50,
+  "tags": [
+    "annealing",
+    "biotech",
+    "protein-folding",
+    "drug-discovery",
+    "advanced"
+  ],
+  "metadata": {
+    "complexity_classical": "NP-hard (Levinthal's paradox)",
+    "complexity_quantum": "Annealing heuristic, no proven speedup",
+    "year_introduced": 2012,
+    "references": [
+      "https://doi.org/10.1038/srep00571"
+    ]
+  },
+  "status": "coming-soon",
+  "blockers": [
+    "qubo-formulation-research",
+    "community-contribution",
+    "Runnable circuit / template implementation pending."
+  ]
+}
